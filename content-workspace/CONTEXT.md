@@ -8,7 +8,7 @@ This file is the routing table for the workspace. If `CLAUDE.md` is the "what is
 |---|---|---|---|---|
 | **01_research** | Gather sources (papers, posts, SciFi, quotes) and find a genuine contrarian view that challenges the premise | the idea + `_config/` | `01_research/[slug]/sources.md`, `01_research/[slug]/contrarian-view.md` | I have material that genuinely challenges my premise, not just supports it |
 | **02_outline** | Pick content type, scope to one sitting (~1 hour drafting), lock hook and close | research output + `_config/format-patterns.md` | `02_outline/[slug]/outline.md` (single) or `02_outline/[slug]/series.md` + `part-N-outline.md` (multi-part exception) | One tight outline draftable in an hour, OR a justified series plan with a real ending |
-| **03_draft** | Collaborative human-AI writing pass, section by section, in voice. Summary and social-impact statement written in this same pass | outline + `_config/` (all of it) | `03_draft/[slug]/index.md` (the post), `03_draft/[slug]/summary.md`, `03_draft/[slug]/social-hooks.md`, optional PRDs in `feature-requests/` | Sounds like me, alt text on every image, opening matches close, no AI tells |
+| **03_draft** | Collaborative human-AI writing pass, section by section, in voice. Summary and social-impact statement written in this same pass | outline + research + the `_config/` files listed in `03_draft/CONTEXT.md` | `03_draft/[slug]/index.md` (the post), `03_draft/[slug]/summary.md`, `03_draft/[slug]/social-hooks.md`, optional PRDs in `feature-requests/` | Sounds like me, alt text on every image, opening matches close, no AI tells |
 | **04_publish_amplify** | Blog live → LinkedIn post → back-link blog → Bluesky/Threads, on optimized timing | finished draft + `_config/platforms.md` | post in `content/post/[slug]/index.md`, live LinkedIn/Bluesky/Threads URLs, PR self-review note | All surfaces live with bi-directional links; PR contains the retrospective |
 
 ## How Stages Connect
@@ -29,7 +29,7 @@ Each `↓` is a human checkpoint. Claude does not auto-flow between stages. Aaro
 
 ## Reference Material (`_config/`)
 
-Every stage reads `_config/` as background. The files there are layered by ICM:
+Every stage reads `voice-and-tone.md` and `audience.md`. Beyond those, the Inputs section of each stage's `CONTEXT.md` lists which files to read. The files are layered by ICM:
 
 | File | Layer | Purpose |
 |---|---|---|
@@ -73,4 +73,4 @@ When Claude starts a session for a piece:
 2. Read `_config/voice-and-tone.md` and `_config/audience.md` (always).
 3. Read the current stage's `CONTEXT.md`.
 4. Read the current piece's working folder for the current stage **and all earlier stages**.
-5. Read `_config/` files relevant to the current stage (e.g., `format-patterns.md` for outline stage, `platforms.md` for publish stage).
+5. Read the other `_config/` files listed in that stage's Inputs.

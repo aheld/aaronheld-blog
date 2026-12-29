@@ -6,7 +6,7 @@ The Hugo blog itself lives at the repo root (`config.yml`, `content/post/`, `lay
 
 ## Current State
 
-New workspace. No active project. The first piece written through this pipeline will exercise it end-to-end and surface what needs tuning.
+The folders are the status. A slug folder inside `01_research/` through `04_publish_amplify/` is an active piece; if there are none, nothing is in progress. Finished pieces have a summary in `_completed/` and, where working files were committed, a folder in `_archive/`.
 
 ## Architecture (ICM Layers)
 
@@ -25,7 +25,7 @@ content-workspace/
 ├── CLAUDE.md             ← you are here (workspace entry point)
 ├── CONTEXT.md            ← stage map and routing
 │
-├── _config/              ← L0–L3 reference material (read by every stage)
+├── _config/              ← L0–L3 reference material (each stage reads what it needs)
 │   ├── voice-and-tone.md         (L0)
 │   ├── audience.md               (L0)
 │   ├── themes.md                 (L1, living)
@@ -67,8 +67,8 @@ The pipeline runs **one stage at a time** with a checkpoint between each. Each s
 ### Per-stage rule
 
 When working in a stage, Claude reads:
-- `_config/` (all of it — that's reference material)
-- The current stage's `CONTEXT.md`
+- `_config/voice-and-tone.md` and `_config/audience.md` (always)
+- The current stage's `CONTEXT.md`, and the other `_config/` files its Inputs section lists
 - The current piece's working folder for that stage
 - Output from any **earlier** stages of this piece (research feeds outline, outline feeds draft, etc.)
 

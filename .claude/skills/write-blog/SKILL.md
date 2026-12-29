@@ -58,7 +58,7 @@ You can compress earlier stages when the material genuinely supports it (e.g., t
 
 ### 03_draft
 
-- Read `_config/` (all of it), `01_research/[slug]/`, `02_outline/[slug]/`.
+- Read the `_config/` files listed in `03_draft/CONTEXT.md`, plus `01_research/[slug]/` and `02_outline/[slug]/`.
 - Draft into `03_draft/[slug]/index.md` with Hugo front matter (`draft: true`). Also produce `summary.md` and `social-hooks.md` in the same pass.
 - Section by section, with feedback at natural breakpoints. Don't write the whole post then ask.
 - If a missing blog feature would make the post better (mermaid in markdown, footnote popovers, etc.), drop a PRD in `content-workspace/feature-requests/[short-slug].md`.

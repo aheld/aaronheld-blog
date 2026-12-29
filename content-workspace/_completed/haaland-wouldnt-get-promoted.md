@@ -43,4 +43,4 @@ Erling Haaland fails every activity metric we use to evaluate engineers (about 2
 
 ## Working artifacts
 
-Research, outline, and draft folders (including `summary.md` and `social-hooks.md`) move to `_archive/haaland-wouldnt-get-promoted/` at close-out.
+Research, outline, and draft folders (including `summary.md` and `social-hooks.md`) are in `_archive/haaland-wouldnt-get-promoted/`.

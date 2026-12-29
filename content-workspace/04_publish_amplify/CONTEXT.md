@@ -89,9 +89,9 @@ Use `gh pr edit [number] --body` to update the PR description, or include the re
 
 **Checkpoint**: PR retrospective written. Stage 4 complete.
 
-### Archival
+### Close-out and archival
 
-Move all `[slug]/` working folders from `01_research/`, `02_outline/`, `03_draft/`, `04_publish_amplify/` into `_archive/[slug]/`. The active stage folders stay clean for the next piece.
+Write the close-out summary in `_completed/[slug].md` (see `CONTEXT.md` at the workspace root for what it covers). Then move all `[slug]/` working folders from `01_research/`, `02_outline/`, `03_draft/`, `04_publish_amplify/` into `_archive/[slug]/`. The active stage folders stay clean for the next piece.
 
 ## Output Format
 
@@ -129,7 +129,7 @@ The retrospective text, before it's pasted into the PR description. Kept as a fi
 
 ## Done Looks Like
 
-> All four surfaces live with bi-directional blog ↔ LinkedIn links. PR contains the retrospective. Working folders archived.
+> All four surfaces live with bi-directional blog ↔ LinkedIn links. PR contains the retrospective. Close-out summary written in `_completed/`. Working folders archived.
 
 ## Anti-Patterns to Avoid
 

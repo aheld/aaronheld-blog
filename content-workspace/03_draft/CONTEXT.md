@@ -15,6 +15,7 @@ This stage is **collaborative**, not generative. Claude proposes prose; Aaron dr
 - `_config/voice-and-tone.md` (read every section against this)
 - `_config/audience.md`
 - `_config/signature-moves.md`
+- `_config/themes.md` (for categories and tags)
 - `_config/format-patterns.md` (the chosen pattern's structure rules)
 - `_config/constraints.md` (hard rules — no em dashes, no AI hedging, image rights, accessibility, etc.)
 
